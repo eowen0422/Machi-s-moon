@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0%" stop-color="#EDDCD3"/>
+      <stop offset="100%" stop-color="#DDC2B7"/>
+    </radialGradient>
+  </defs>
+  <rect width="180" height="180" fill="url(#bg)"/>
+  <!-- crescent -->
+  <path d="M 104 38 A 46 46 0 1 0 104 130 A 36 46 0 1 1 104 38 Z" fill="none" stroke="#BFA169" stroke-width="2.4" opacity="0.95"/>
+  <!-- wool puff -->
+  <g opacity="0.92">
+    <circle cx="118" cy="122" r="11" fill="#F7F1E4"/>
+    <circle cx="129" cy="118" r="9" fill="#F7F1E4"/>
+    <circle cx="125" cy="128" r="8.5" fill="#F2EADA"/>
+    <circle cx="111" cy="129" r="7" fill="#F2EADA"/>
+  </g>
+  <!-- sparkles -->
+  <path d="M 50 50 L 52 56 L 58 58 L 52 60 L 50 66 L 48 60 L 42 58 L 48 56 Z" fill="#BFA169" opacity="0.55"/>
+  <circle cx="136" cy="58" r="1.6" fill="#BFA169" opacity="0.5"/>
+</svg>
